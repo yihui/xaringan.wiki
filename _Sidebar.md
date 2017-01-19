@@ -1,10 +1,7 @@
-# Table of Contents
-* [Home][home]
-* [Prerequisites](prerequisites)
-* [Changing fonts][fonts]
-* [Title slide][title_slide]
+* [[Home]]
+* [[Prerequisites]]
+* [[Changing fonts]]
 
-[home]: https://github.com/myproject/wiki/Home
-[fonts]: https://github.com/yihui/xaringan/wiki/Changing-fonts
-[prerequisites]: https://github.com/yihui/xaringan/wiki/Prerequisites
-[title_slide]: https://github.com/yihui/xaringan/wiki/Title-slide
+* [[Title slide]]
+  * [[Background image|Title slide#background-image]]
+  * [[Background image|Title slide#background-image]]
