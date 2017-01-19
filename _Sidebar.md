@@ -1,7 +1,11 @@
 * [[Home]]
 * [[Prerequisites]]
 * [[Changing fonts]]
-
 * [[Title slide]]
   * [[Background image|Title slide#background-image]]
-  * [[Background image|Title slide#background-image]]
+  * [[Color and linespacing of headers|Title slide#Color and linespacing of headers]]
+  * [[Slide number removal|Title slide#Slide number removal]]
+  * [[Adjusting vertical space|Title slide#Adjusting vertical space]]
+* [[Inline-code highlighting]]
+* [[Link color]]
+* [[Slide layouts]]
