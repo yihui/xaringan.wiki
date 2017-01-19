@@ -1,4 +1,4 @@
-# My menu
+# Table of Contents
 * [Home][home]
 * [Prerequisites](prerequisites)
 * [Changing fonts][fonts]
