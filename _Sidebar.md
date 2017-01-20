@@ -8,3 +8,5 @@
 * [[Inline-code highlighting]]
 * [[Link color]]
 * [[Slide layouts]]
+* [[Slide numbers]]
+
