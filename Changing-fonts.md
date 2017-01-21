@@ -10,7 +10,7 @@ and for the body:
 body { font-family: 'Droid Serif', 'Palatino Linotype', 'Book Antiqua', Palatino, 'Microsoft YaHei', 'Songti SC', serif; }
 ``` 
 
-For the headers, only `Yanone Kaffeesatz` is specified. This font is import from Google fonts (@`import url(https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz);`). 
+For the headers, only `Yanone Kaffeesatz` is specified. This font is import from Google fonts (`@import url(https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz);`). 
 
 ```css
 h1, h2, h3 {
@@ -29,4 +29,4 @@ If you want to change your code font to "Ubunto Mono", you can just search for t
 
 You do not have to delete the predefined ones - if the first font specified does not work, fallback fonts are a good backup. 
 
-NOTE: If you are using `self_contained: true`, see [this](https://github.com/yihui/xaringan/issues/6https://github.com/yihui/xaringan/issues/6) issue when using custom fonts.
+NOTE: If you are using `self_contained: true`, see [issue #6](https://github.com/yihui/xaringan/issues/6) when using custom fonts.
