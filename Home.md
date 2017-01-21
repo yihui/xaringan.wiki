@@ -11,7 +11,7 @@ Your YAML header should look as follows:
 ```YAML
 ---
 title: "Presentation Ninja"
-subtitle: "⚔<br/>with xaringan"
+subtitle: "with xaringan"
 author: "Yihui Xie"
 date: "2016/12/12"
 output:
@@ -26,4 +26,10 @@ output:
 
 In this example I assume that our file is named `my-theme.css`. If you want to specify multiple files and split up your CSS modifications, use square brackets: `css: ["my-theme.css", "my-font.css"]`.
 
-It is recommended to copy the default CSS `example.css` [(Link)](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/example.css) and adapt this copy to your needs.
+You can either copy the default CSS [`example.css`](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/example.css) and adapt this copy to your needs, or change a small subset of CSS rules based on this CSS file. In the former case, you completely override the `css` option of `moon_reader()`, e.g., `css: "my-theme.css"`; in the latter case, you can add your CSS file after `"default"` (`"default"` means the aforementioned `example.css`), e.g.,
+
+```yaml
+output:
+  xaringan::moon_reader:
+    css: ["default", "my-theme.css"]
+```
