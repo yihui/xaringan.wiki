@@ -2,7 +2,7 @@
 * [[Changing Fonts]]
 * [[Title Slide]]
   * [[Background Image|Title slide#background-image]]
-  * [[Color and Linespacing of headers|Title slide#Color and Linespacing of Headers]]
+  * [[Color and Linespacing of Headers|Title slide#Color and Linespacing of Headers]]
   * [[Slide Number Removal|Title slide#Slide Number Removal]]
   * [[Adjusting Vertical Space|Title slide#Adjusting Vertical Space]]
 * [[Inline-Code Highlighting]]
