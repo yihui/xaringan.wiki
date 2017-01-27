@@ -10,3 +10,4 @@
 * [[Slide Layouts]]
 * [[Slide Number]]
 * [[Font Size]]
+* [[Export Slides to PDF]]
