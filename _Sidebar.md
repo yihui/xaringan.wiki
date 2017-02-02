@@ -7,6 +7,7 @@
   * [[Adjusting Vertical Space|Title slide#Adjusting Vertical Space]]
 * [[Inline-Code Highlighting]]
 * [[Link Color]]
+* [[Slide Margin]]
 * [[Slide Layouts]]
 * [[Slide Number]]
 * [[Font Size]]
