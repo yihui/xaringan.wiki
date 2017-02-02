@@ -1,4 +1,4 @@
-Using the .css file, you can change some characteristic of slide using `.remark-slide-content.`
+Using the .css file, you can change some characteristics of slides using `.remark-slide-content.`
 
 For example, the following lines will drastically reduce the margin of your slides.
 
@@ -9,6 +9,11 @@ For example, the following lines will drastically reduce the margin of your slid
   padding-right: 10px;
   padding-bottom: 10px;
 }
+```
+
+To specify the margin of the first title h1, you can add to your .css file:
+
+```css
 .remark-slide-content > h1:first-of-type {
   margin-top: 0px;
 }
