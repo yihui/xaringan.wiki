@@ -1,4 +1,4 @@
-When browsing the remark repo, various approaches exist converting html slides to pdf. See [this issue](https://github.com/gnab/remark/issues/50).
+When browsing the remark repo, various approaches exist converting html slides to pdf. The most convenient way is to print the slides to PDF using your web browser (e.g. `Ctrl + P` or `Command + P` in Google Chrome), but there are some aesthetic issues at the moment. See [this issue](https://github.com/gnab/remark/issues/50) for more details.
 
 The one which is most automatable and reliable is [`decktape.js`](https://github.com/astefanutti/decktape). 
 Please follow the README instructions to install it. 
