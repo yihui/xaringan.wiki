@@ -8,3 +8,5 @@ You just need to make one command-line call (or use `system()` to stay in R) whi
 ```r
 system("phantomjs decktape.js slides.html slides.pdf")
 ```
+
+There is also a Docker container that includes all dependencies if you are familiar with Docker and don't want to follow through the somewhat complex installation procedure.
