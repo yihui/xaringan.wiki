@@ -11,5 +11,5 @@
 * [[Slide Layouts]]
 * [[Slide Number]]
 * [[Font Size]]
-* [[Footer and header lines]
+* [[Footer and header lines]]
 * [[Export Slides to PDF]]
