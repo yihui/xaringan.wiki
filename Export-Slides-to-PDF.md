@@ -10,5 +10,5 @@ Please follow the README instructions to install it.
 You just need to make one command-line call (or use `system()` to stay in R) which looks as follows:
 
 ```r
-system("`npm bin`/decktape slides.html slides.pdf") # decktape v2.5.0
+system("`npm bin`/decktape remark slides.html slides.pdf") # decktape v2.5.0
 ```
