@@ -57,6 +57,6 @@ Many title slide layouts use predefined blocks with different colours for main t
 }
 ```
 
-Setting `margin-top: -70px;` will reduce the vertical space of your header and move it more upwards. You can to the same with `margin-bottom`, `margin-right` or `margin-left`. 
+Setting `margin-top: -70px;` will reduce the vertical space of your header and move it more upwards. You can do the same with `margin-bottom`, `margin-right` or `margin-left`. 
 
 NOTE: Changing the margins of one header level may also have effects on other heading levels! 
