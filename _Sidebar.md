@@ -5,6 +5,7 @@
   * [[Color and Linespacing of Headers|Title slide#Color and Linespacing of Headers]]
   * [[Slide Number Removal|Title slide#Slide Number Removal]]
   * [[Adjusting Vertical Space|Title slide#Adjusting Vertical Space]]
+  * [[Further customization]]
 * [[Inline-Code Highlighting]]
 * [[Link Color]]
 * [[Slide Margin]]
