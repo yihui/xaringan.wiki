@@ -60,3 +60,12 @@ Many title slide layouts use predefined blocks with different colours for main t
 Setting `margin-top: -70px;` will reduce the vertical space of your header and move it more upwards. You can do the same with `margin-bottom`, `margin-right` or `margin-left`. 
 
 NOTE: Changing the margins of one header level may also have effects on other heading levels! 
+
+# Further customization
+
+When setting `seal: false` in the YAML header, the first slide of the presentation will not use the information from the YAML header.
+This is particular helpful to create a title slide fully from scratch using custom HTML `div` boxes.
+To do so, you can either use the existing `title-slide` class or define a new one in a custom CSS and tweak it.
+Within it, you can define custom `div` boxes and insert them into the slide using HTML. 
+
+Such custom `divs` are also useful if you want to have a specific image/color box repeated across all slides except the title slide. See the following [question on stackoverflow](https://stackoverflow.com/questions/48976338/how-can-i-modifiy-the-positions-of-the-text-and-logo-on-rmarkdown-title-slide/49018455#49018455) for an example. 
