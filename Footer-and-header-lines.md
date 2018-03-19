@@ -31,6 +31,7 @@ div.my-footer span {
     position: absolute;
     left: 15px;
     bottom: 2px;
+}
 ```
 
 ### 2. Reference the class in the presentation and add the custom CSS file to the YAML header:
