@@ -26,7 +26,7 @@ output:
 
 In this example I assume that our file is named `my-theme.css`. If you want to specify multiple files and split up your CSS modifications, use square brackets: `css: ["my-theme.css", "my-font.css"]`.
 
-You can either copy the default CSS [`example.css`](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/example.css) and adapt this copy to your needs, or change a small subset of CSS rules based on this CSS file. In the former case, you completely override the `css` option of `moon_reader()`, e.g., `css: "my-theme.css"`; in the latter case, you can add your CSS file after `"default"` (`"default"` means the aforementioned `example.css`), e.g.,
+You can either copy the default CSS [`default.css`](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/default.css) and adapt this copy to your needs, or change a small subset of CSS rules based on this CSS file. In the former case, you completely override the `css` option of `moon_reader()`, e.g., `css: "my-theme.css"`; in the latter case, you can add your CSS file after `"default"` (`"default"` means the aforementioned `example.css`), e.g.,
 
 ```yaml
 output:
