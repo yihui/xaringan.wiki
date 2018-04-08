@@ -14,3 +14,4 @@
 * [[Font Size]]
 * [[Footer and header lines]]
 * [[Export Slides to PDF]]
+* [[Bibliography and citations]]
