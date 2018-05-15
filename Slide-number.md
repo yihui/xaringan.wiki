@@ -27,5 +27,5 @@ output:
       # Examples
       slideNumberFormat: "%current%"                  # 12
       slideNumberFormat: "Slide %current% of %total%" # Slide 12 of 42
-      slideNumberFormat: "%current%/%total"           # 12/42 
+      slideNumberFormat: "%current%/%total%"           # 12/42 
 ---
