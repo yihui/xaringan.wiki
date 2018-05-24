@@ -29,5 +29,5 @@ If you want to change your code font to "Ubunto Mono", you can just search for t
 
 You do not have to delete the predefined ones - if the first font specified does not work, fallback fonts are a good backup. 
 
-NOTE: If you are using `self_contained: true`, see [issue #6](https://github.com/yihui/xaringan/issues/6) when using custom fonts.
+NOTE: If you are using `self_contained: true`, see [issue #6](https://github.com/yihui/xaringan/issues/6) when using custom fonts.  
 NOTE2: If you are using netlify to deploy your slides and defined google fonts as above, see [issue #141](https://github.com/yihui/xaringan/issues/141) to avoid google fonts not displaying. 
