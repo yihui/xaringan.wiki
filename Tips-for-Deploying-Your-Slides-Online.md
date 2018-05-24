@@ -16,4 +16,4 @@ If you have problems during deploying your xaringan online, here are some tips t
 
 1.  Host slides on netlify: google fonts defined in CSS are not displaying correctly.
 
-This is because the `@import` rule for google fonts must be on top of your css file, but netlify would **by default** bundle your multiple css files into one, so the rules will not work. 
+This is because the `@import` rule for google fonts must be on top of your css file, but netlify would **by default** bundle your multiple css files into one, so the rules will not work. see [issue #141](https://github.com/yihui/xaringan/issues/141)
