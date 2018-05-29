@@ -1,3 +1,42 @@
+# With the {webshot} package
+
+> Note: this has only been tested on MacOS right now.
+
+The `webshot()` function from the {webshot} package can render a xaringan html in pdf. 
+
+Here's how to: 
+
+## Install the package
+
+``` r 
+# install.package("webshot")
+library(webshot)
+```
+
+## Be sure to have PhantomJS installed
+
+To run the first time you use the package:
+ 
+``` r 
+install_phantomjs()
+```
+
+## Convert to pdf
+
+The `webshot()` function can convert using a link to a local pdf. To do this, you'll use the `file` protocol. Here's a simple way to point to your local file: 
+
+``` r
+file_name <- paste0("file://", normalizePath("my_xaringan.html"))
+```
+
+You can then: 
+
+``` r 
+webshot(file_name, "mypdf.pdf")
+```
+
+> Be sure to have the `.pdf` extension to your destination filename
+
 # Manual conversion via Web Browser
 
 When browsing the `remark` repo, various approaches exist converting HTML slides to PDF. One way is to print the slides to PDF using your web browser (e.g. `Ctrl + P` or `Command + P` in `Google Chrome`). There used to be some aesthetic issues, but they have been mostly solved ([#65](https://github.com/yihui/xaringan/issues/65)).
