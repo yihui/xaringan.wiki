@@ -13,6 +13,7 @@
 * [[Slide Number]]
 * [[Font Size]]
 * [[Footer and header lines]]
+* [[Importing from Microsoft Powerpoint]]
 * [[Export Slides to PDF]]
 * [[Bibliography and citations]]
 * [[Tips for Deploying Your Slides Online]]
