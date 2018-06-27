@@ -9,7 +9,7 @@ Here's how to:
 ## Install the package
 
 ``` r 
-# install.package("webshot")
+# install.packages("webshot")
 library(webshot)
 ```
 
