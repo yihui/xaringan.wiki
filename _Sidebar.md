@@ -7,6 +7,7 @@
   * [[Adjusting Vertical Space|Title slide#Adjusting Vertical Space]]
   * [[Further customization|Title slide#Further customization]]
 * [[Inline-Code Highlighting]]
+* [[Colored terminal output]]
 * [[Link Color]]
 * [[Slide Margin]]
 * [[Slide Layouts]]
@@ -16,4 +17,4 @@
 * [[Importing from Microsoft Powerpoint]]
 * [[Export Slides to PDF]]
 * [[Bibliography and citations]]
-* [[Tips for Deploying Your Slides Online]]
+* [[Tips for deploying your slides online]]
