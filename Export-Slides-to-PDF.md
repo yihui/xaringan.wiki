@@ -1,6 +1,6 @@
 # With the {webshot} package
 
-> Note: this has only been tested on MacOS & Linux right now.
+> Note: this has only been tested on Windows (10), MacOS & Linux right now.
 
 The `webshot()` function from the {webshot} package can render a xaringan html in pdf. 
 
