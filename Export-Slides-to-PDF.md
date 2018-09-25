@@ -23,7 +23,7 @@ install_phantomjs()
 
 ## Convert to pdf
 
-The `webshot()` function can convert using a link to a local pdf. To do this, you'll use the `file` protocol. Here's a simple way to point to your local file: 
+The `webshot()` function can convert using a link to a local html. To do this, you'll use the `file` protocol. Here's a simple way to point to your local file: 
 
 ``` r
 file_name <- paste0("file://", normalizePath("my_xaringan.html"))
