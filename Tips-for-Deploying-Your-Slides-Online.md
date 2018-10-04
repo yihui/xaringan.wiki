@@ -27,7 +27,8 @@ body { font-family: 'Droid Serif', 'Palatino Linotype', 'Book Antiqua', Palatino
 ...
 ```
 
-[Netlify] bundles multiple CSS files into a single file **by default**, which may break the `@import` rule and invalidate the font setting. You can avoid this by:
+[Netlify] bundles multiple CSS files into a single file **by default**, which may break the `@import` rule and invalidate the font setting. 
+#### Solution
 - Order the CSS files in your YAML header in xaringan such that the fonts are imported first. For example: `css: ["default-fonts", "default"]`. 
 - Disable `bundle and minify css` in netlify.
 
@@ -35,4 +36,6 @@ See [issue #141](https://github.com/yihui/xaringan/issues/141) for more details.
 
 ### Fonts might be different after render locally and on web server
 
-It can happens that same Rmd document rendered with same `xaringan` version will produce different fonts on local machine and remote server. The reason is likely to be external source of fonts, as can be observed in [default-fonts.css](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/default-fonts.css). Setting up web server with tool like [servr](https://github.com/yihui/servr) is likely to solve issue on the side of your local machine. Another way is to use fonts that does need to be downloaded from external source.
+It can happens that same Rmd document rendered with same `xaringan` version will produce different fonts on local machine and remote server. The reason is likely to be external source of fonts, as can be observed in [default-fonts.css](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/default-fonts.css). 
+#### Solution
+Setting up web server with tool like [servr](https://github.com/yihui/servr) is likely to solve issue on the side of your local machine. Another way is to use fonts that does need to be downloaded from external source.
