@@ -1,4 +1,3 @@
-# Prerequisites
 
 To enable slide modifications, you need to specify a custom `.css` file in the YAML header of your `.Rmd` file.  
 Make sure to insert the relative path to the file if it is not placed in the same directory as your `.Rmd` file.   
