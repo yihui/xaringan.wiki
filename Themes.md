@@ -29,7 +29,11 @@ Below are screenshots of some of the available themes.
 
 ## kunoichi
 
+![kunoichi](https://github.com/emitanaka/ninja-theme/raw/master/docs/images/kunoichi-showcase.gif)
+
+<!--
 ![kunoichi](https://user-images.githubusercontent.com/1747068/46748909-b2a87780-cc82-11e8-8a47-7a2f17f907fa.png)
+-->
 
 ## chocolate
 
