@@ -17,7 +17,7 @@ Below are screenshots of some of the available themes.
 
 ## rutgers
 
-![rutgers](https://raw.githubusercontent.com/jvcasillas/ru_xaringan/master/img/ex/title_slide.png)
+![rutgers](https://raw.githubusercontent.com/jvcasillas/ru_xaringan/master/img/ex/rutgers_showcase.gif)
 
 ## middlebury
 
