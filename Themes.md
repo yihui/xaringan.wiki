@@ -21,7 +21,7 @@ Below are screenshots of some of the available themes.
 
 ## middlebury
 
-![middlebury](https://raw.githubusercontent.com/jvcasillas/midd_xaringan/master/img/ex/title_page.png)
+![middlebury](https://raw.githubusercontent.com/jvcasillas/midd_xaringan/master/img/ex/middlebury_showcase.gif)
 
 ## lucy
 
