@@ -1,0 +1,23 @@
+`xaringan` comes with the default theme as well as user contributed themes. You can see all of the currently 
+available themes using `names(xaringan:::list_css())`, which currently (version 0.7.2) provides the following list: 
+
+```
+ [1] "default-fonts"    "default"          "duke-blue"       
+ [4] "hygge-duke"       "hygge"            "kunoichi"        
+ [7] "lucy-fonts"       "lucy"             "metropolis-fonts"
+[10] "metropolis"       "middlebury-fonts" "middlebury"      
+[13] "ninjutsu"         "rladies-fonts"    "rladies"         
+[16] "robot-fonts"      "robot"            "rutgers-fonts"   
+[19] "rutgers"          "shinobi"          "tamu-fonts"      
+[22] "tamu"             "uo-fonts"         "uo"   
+```
+
+Below are screenshots of some of the available themes. 
+
+## rutgers
+
+![rutgers](https://raw.githubusercontent.com/jvcasillas/ru_xaringan/master/img/ex/title_slide.png)
+
+## middlebury
+
+![middlebury](https://raw.githubusercontent.com/jvcasillas/midd_xaringan/master/img/ex/title_page.png)
