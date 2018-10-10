@@ -25,3 +25,8 @@ Below are screenshots of some of the available themes.
 ## lucy
 
 ![lucy](https://user-images.githubusercontent.com/1747068/46748728-3877f300-cc82-11e8-8f85-89dce4b510d7.png)
+
+## kunoichi
+
+![kunoichi](https://user-images.githubusercontent.com/1747068/46748909-b2a87780-cc82-11e8-8a47-7a2f17f907fa.png)
+
