@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Prerequisites]]
 * [[Changing Fonts]]
+* [[Themes]]
 * [[Title Slide]]
   * [[Background Image|Title slide#background-image]]
   * [[Color and Linespacing of Headers|Title slide#Color and Linespacing of Headers]]
