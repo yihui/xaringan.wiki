@@ -30,3 +30,6 @@ Below are screenshots of some of the available themes.
 
 ![kunoichi](https://user-images.githubusercontent.com/1747068/46748909-b2a87780-cc82-11e8-8a47-7a2f17f907fa.png)
 
+## chocolate
+
+![chocolate](https://user-images.githubusercontent.com/1747068/46749034-eedbd800-cc82-11e8-8c7e-527a6d97a23b.png)
