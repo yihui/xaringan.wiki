@@ -2,14 +2,15 @@
 available themes using `names(xaringan:::list_css())`, which currently (version 0.7.2) provides the following list: 
 
 ```
- [1] "default-fonts"    "default"          "duke-blue"       
- [4] "hygge-duke"       "hygge"            "kunoichi"        
- [7] "lucy-fonts"       "lucy"             "metropolis-fonts"
-[10] "metropolis"       "middlebury-fonts" "middlebury"      
-[13] "ninjutsu"         "rladies-fonts"    "rladies"         
-[16] "robot-fonts"      "robot"            "rutgers-fonts"   
-[19] "rutgers"          "shinobi"          "tamu-fonts"      
-[22] "tamu"             "uo-fonts"         "uo"   
+ [1] "chocolate-fonts"  "chocolate"        "default-fonts"   
+ [4] "default"          "duke-blue"        "hygge-duke"      
+ [7] "hygge"            "kunoichi"         "lucy-fonts"      
+[10] "lucy"             "metropolis-fonts" "metropolis"      
+[13] "middlebury-fonts" "middlebury"       "ninjutsu"        
+[16] "rladies-fonts"    "rladies"          "robot-fonts"     
+[19] "robot"            "rutgers-fonts"    "rutgers"         
+[22] "shinobi"          "tamu-fonts"       "tamu"            
+[25] "uo-fonts"         "uo"   
 ```
 
 Below are screenshots of some of the available themes. 
