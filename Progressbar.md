@@ -1,5 +1,5 @@
 
-It is possible to add a progress bar instead of slide number.
+It is possible to use a progress bar instead of slide number.
 
 * In the YAML header, add the following code under `nature`:
 
@@ -34,6 +34,7 @@ It is possible to add a progress bar instead of slide number.
 }
 ```
 
+[A demo](https://tcgriffith.github.io/cosx_exps/test33.html#1)
 
 
 
