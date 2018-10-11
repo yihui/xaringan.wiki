@@ -15,7 +15,7 @@ available themes using `names(xaringan:::list_css())`, which currently (version 
 
 Below are screenshots of some of the available themes. 
 
-## rutgers
+## Rutgers
 
 ![rutgers](https://raw.githubusercontent.com/jvcasillas/ru_xaringan/master/img/ex/rutgers_showcase.gif)
 
