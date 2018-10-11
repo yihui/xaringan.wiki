@@ -20,5 +20,5 @@
 * General Tips
     * [[Importing from Microsoft Powerpoint]]
     * [[Export Slides to PDF]]
-    * [[Tips for deploying your slides online]]
+    * [[Deploy Slides Online]]
     * [[Bibliography and citations]]
