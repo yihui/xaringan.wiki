@@ -12,7 +12,7 @@ It is possible to use a progress bar instead of slide number.
         </div>`
 ```
 
-* Put the following style in your custom CSS, or include them in the xaringan main content between style tag (`<style></style>`)
+* Put the following style in your custom CSS, or include them in the xaringan main content between a pair of style tags (`<style></style>`)
 
 ```
 .remark-slide-number {
@@ -39,4 +39,4 @@ It is possible to use a progress bar instead of slide number.
 
 
 
-(Source(and a full example): [issue #109](https://github.com/yihui/xaringan/issues/109))
+(Source and a full example): [issue #109](https://github.com/yihui/xaringan/issues/109))
