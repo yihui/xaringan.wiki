@@ -14,6 +14,7 @@
     * [[Slide Layouts]]
     * [[Slide Number]]
     * [[Footer and header lines]]
+    * [[Progressbar]]
 
 * General Tips
     * [[Importing from Microsoft Powerpoint]]
