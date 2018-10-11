@@ -4,7 +4,8 @@
 
 * Customization
     * [[Prerequisites]]
-    * [[Changing Fonts]]
+    * [[Change Fonts|Changing Fonts]]
+    * [[Change Font Size|Font Size]]
     * [[Title Slide]]
     * [[Inline-Code Highlighting]]
     * [[Colored terminal output]]
@@ -12,7 +13,6 @@
     * [[Slide Margin]]
     * [[Slide Layouts]]
     * [[Slide Number]]
-    * [[Font Size]]
     * [[Footer and header lines]]
 
 * General Tips
