@@ -1,7 +1,5 @@
 * [[Home]]
 
-* [[Getting Started]]
-
 * [[Themes Showcase|themes]]
 
 * Customization
