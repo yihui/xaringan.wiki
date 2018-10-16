@@ -39,7 +39,7 @@ webshot(file_name, "mypdf.pdf")
 
 # Manual conversion via Web Browser
 
-When browsing the `remark` repo, various approaches exist converting HTML slides to PDF. One way is to print the slides to PDF using your web browser (e.g. `Ctrl + P` or `Command + P` in `Google Chrome`). Firefox is not supported, Chrome should works bests. There used to be some aesthetic issues, but they have been mostly solved ([#65](https://github.com/yihui/xaringan/issues/65)).
+When browsing the `remark` repo, various approaches exist converting HTML slides to PDF. One way is to print the slides to PDF using your web browser (e.g. `Ctrl + P` or `Command + P` in `Google Chrome`). Firefox is not supported, Chrome should work best. There used to be some aesthetic issues, but they have been mostly solved ([#65](https://github.com/yihui/xaringan/issues/65)).
 
 # Automated conversion using decktape
 
