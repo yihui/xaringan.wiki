@@ -1,7 +1,7 @@
 <img src="https://user-images.githubusercontent.com/163582/45438104-ea200600-b67b-11e8-80fa-d9f2a99a03b0.png" align="right" alt="Sharingan" width="180" />
 
 
-Welcome to the xaringan wiki!
+Welcome
 
 * If you are new to xaringan, please refer to the [xaringan official document](https://slides.yihui.name/xaringan/) first, which covers most of the basics to help you get started.
 
@@ -17,5 +17,4 @@ Welcome to the xaringan wiki!
 ## Resouces
 
 * [xaringan Official Document (in slides)](https://slides.yihui.name/xaringan/)
-
 * [remark.js Wiki](https://github.com/gnab/remark/wiki)
