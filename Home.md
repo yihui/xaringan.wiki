@@ -17,4 +17,5 @@ Welcome to the xaringan wiki!
 ## Resouces
 
 * [xaringan Official Document (in slides)](https://slides.yihui.name/xaringan/)
+
 * [remark.js Wiki](https://github.com/gnab/remark/wiki)
