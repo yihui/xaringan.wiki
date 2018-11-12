@@ -7,7 +7,7 @@ If you look into `example.css`, it comes with several predefined fonts for code:
 and for the body:
 
 ```css
-body { font-family: 'Droid Serif', 'Palatino Linotype', 'Book Antiqua', Palatino, 'Microsoft YaHei', 'Songti SC', serif; }
+body { font-family: 'Droid Serif', 'Palatino Linotype', 'Book Antiqua', 'Palatino', 'Microsoft YaHei', 'Songti SC', serif; }
 ``` 
 
 For the headers, only `Yanone Kaffeesatz` is specified. This font is import from Google fonts (`@import url(https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz);`). 
