@@ -13,7 +13,7 @@ If you have problems during deploying your xaringan slides online, here are some
 
 ## Tips
 
-### Importing fonts when hosting slides on [Netlify]
+### 1. Importing fonts when hosting slides on [Netlify]
 
 [Netlify]: https://netlify.com
 [google-fonts]: https://fonts.google.com
@@ -36,7 +36,7 @@ body { font-family: 'Droid Serif', 'Palatino Linotype', 'Book Antiqua', Palatino
 
 See [issue #141](https://github.com/yihui/xaringan/issues/141) for more details.
 
-### Fonts might be different after render locally and on web server
+### 2. Fonts might be different after render locally and on web server
 
 It can happens that same Rmd document rendered with same `xaringan` version will produce different fonts on local machine and remote server. The reason is likely to be external source of fonts, as can be observed in [default-fonts.css](https://github.com/yihui/xaringan/blob/master/inst/rmarkdown/templates/xaringan/resources/default-fonts.css). 
 #### Solution
