@@ -18,3 +18,4 @@ Welcome
 
 * [xaringan Official Document (in slides)](https://slides.yihui.name/xaringan/)
 * [remark.js Wiki](https://github.com/gnab/remark/wiki)
+* [r package xaringanthemer](https://github.com/gadenbuie/xaringanthemer)
