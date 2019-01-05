@@ -35,11 +35,11 @@ Below are screenshots of some of the available themes.
 
 ### Rutgers
 
-![rutgers](https://raw.githubusercontent.com/jvcasillas/ru_xaringan/master/img/ex/rutgers_showcase.gif)
+![rutgers](https://cdn.jsdelivr.net/gh/jvcasillas/ru_xaringan@master/img/ex/rutgers_showcase.gif)
 
 ### middlebury
 
-![middlebury](https://raw.githubusercontent.com/jvcasillas/midd_xaringan/master/img/ex/middlebury_showcase.gif)
+![middlebury](https://cdn.jsdelivr.net/gh/jvcasillas/midd_xaringan@master/img/ex/middlebury_showcase.gif)
 
 ### lucy
 
@@ -47,11 +47,7 @@ Below are screenshots of some of the available themes.
 
 ### kunoichi
 
-![kunoichi](https://github.com/emitanaka/ninja-theme/raw/master/docs/images/kunoichi-showcase.gif)
-
-<!--
-![kunoichi](https://user-images.githubusercontent.com/1747068/46748909-b2a87780-cc82-11e8-8a47-7a2f17f907fa.png)
--->
+![kunoichi](https://cdn.jsdelivr.net/gh/emitanaka/ninja-theme@master/docs/images/kunoichi-showcase.gif)
 
 ### chocolate
 
