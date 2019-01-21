@@ -39,9 +39,8 @@ Below are screenshots of some of the available themes.
 
 ### middlebury
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="MccESZz"><a href="//imgur.com/MccESZz"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
-![middlebury](https://cdn.jsdelivr.net/gh/jvcasillas/midd_xaringan@master/img/ex/middlebury_showcase.gif)
+![](https://cdn.jsdelivr.net/gh/jvcasillas/midd_xaringan@master/img/ex/middlebury_showcase.gif)
 
 ### lucy
 
