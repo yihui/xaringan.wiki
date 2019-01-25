@@ -40,7 +40,7 @@ Below are screenshots of some of the available themes.
 ### middlebury
 
 
-![](https://cdn.jsdelivr.net/gh/jvcasillas/midd_xaringan@master/img/ex/middlebury_showcase.gif)
+![middlebury](https://cdn.jsdelivr.net/gh/jvcasillas/midd_xaringan@master/img/ex/middlebury_showcase.gif)
 
 ### lucy
 
