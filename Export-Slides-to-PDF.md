@@ -1,4 +1,13 @@
-# With the {webshot} package
+# With the pagedown package and Chrome
+
+If you have installed Google Chrome or Chromium, you can use the function `pagedown::chrome_print()` to print an HTML page to PDF:
+
+```r
+# remotes::install_github(c('rstudio/pagedown', 'yihui/xaringan'))
+pagedown::chrome_print("path/to/your/xaringan.html")
+```
+
+# With the webshot package
 
 > Note: this has only been tested on Windows (10), MacOS & Linux right now.
 
