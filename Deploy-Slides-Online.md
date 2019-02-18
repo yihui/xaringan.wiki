@@ -7,7 +7,7 @@ Cool kids will dump their xaringan slides online and never bring a usb stick to 
 
 [Here is an example by Anna Kennedy](http://annaken.github.io/hosting-revealjs-presentation-github-pages)
 
-[Here is a live example by TC](https://github.com/tcgriffith/xaringan_gh)
+[Here is a github page example by TC](https://github.com/tcgriffith/xaringan_gh)
 
 If you have problems during deploying your xaringan slides online, here are some tips that might be of help.
 
