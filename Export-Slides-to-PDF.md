@@ -5,6 +5,9 @@ If you have installed Google Chrome or Chromium, you can use the function `paged
 ```r
 # remotes::install_github(c('rstudio/pagedown', 'yihui/xaringan'))
 pagedown::chrome_print("path/to/your/xaringan.html")
+
+# or just pass the Rmd file path to chrome_print()
+pagedown::chrome_print("path/to/your/xaringan.Rmd")
 ```
 
 # With the webshot package
