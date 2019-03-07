@@ -3,11 +3,14 @@
 If you have installed Google Chrome or Chromium, you can use the function `pagedown::chrome_print()` to print an HTML page to PDF:
 
 ```r
+install.packages(c("pagedown", "xaringan"))
+# make sure you have pagedown >= 0.2 and xaringan >= 0.9; if not, run
 # remotes::install_github(c('rstudio/pagedown', 'yihui/xaringan'))
-pagedown::chrome_print("path/to/your/xaringan.html")
 
-# or just pass the Rmd file path to chrome_print()
-pagedown::chrome_print("path/to/your/xaringan.Rmd")
+pagedown::chrome_print("path/to/your/slides.Rmd")
+
+# or just pass the HTML output file path to chrome_print()
+pagedown::chrome_print("path/to/your/slides.html")
 ```
 
 # With the webshot package
