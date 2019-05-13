@@ -61,7 +61,7 @@ Setting `margin-top: -70px;` will reduce the vertical space of your header and m
 
 NOTE: Changing the margins of one header level may also have effects on other heading levels! 
 
-# Disable default title slide
+## Disable default title slide
 
 When setting `seal: false` in the YAML header, the first slide of the presentation will not use the information from the YAML header.
 This is particular helpful to create a title slide fully from scratch using custom HTML `div` boxes.
