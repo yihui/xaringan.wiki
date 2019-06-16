@@ -2,13 +2,13 @@ It is possible to cite sources from a `.bib` file using the `RefManageR` package
 
 Setup the `BibOptions` at the beginning of your slides. Here is an example: 
 
-    ```{r, load_refs, echo=FALSE, cache=FALSE}
+    ```{r, load_refs, include=FALSE, cache=FALSE}
     library(RefManageR)
-    BibOptions(check.entries = FALSE, 
-               bib.style = "authoryear", 
-               cite.style = 'alphabetic', 
+    BibOptions(check.entries = FALSE,
+               bib.style = "authoryear",
+               cite.style = "alphabetic",
                style = "markdown",
-               hyperlink = FALSE, 
+               hyperlink = FALSE,
                dashed = FALSE)
     myBib <- ReadBib("./myBib.bib", check = FALSE)
     ```
@@ -19,7 +19,7 @@ In order to automatically generate your bibliography, use the `PrintBibliography
 
     # References
 
-    ```{r, 'refs', results='asis', echo=FALSE}
+    ```{r refs, results='asis', include=FALSE}
     PrintBibliography(myBib)
     ```
 
