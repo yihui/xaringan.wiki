@@ -2,7 +2,7 @@ A theme typically consists of two CSS files foo.css and foo-fonts.css, where foo
 
 ## How to Use
 
-To use a theme, you can specify the css option as an array of CSS filenames (without the .css extensions), e.g.
+To use a theme, you can specify the css option as an array of CSS filenames (without the .css extensions). Include the `default` theme as the first css option to retain all of the CSS styles in the default xaringan presentation theme.
 
 ```
 output:
