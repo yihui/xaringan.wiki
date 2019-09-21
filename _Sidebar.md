@@ -15,6 +15,7 @@
     * [[Slide Number]]
     * [[Footer and header lines]]
     * [[Progressbar]]
+    * [[Word wrapping of code output]]
 
 * General Tips
     * [[Importing from Microsoft Powerpoint]]
