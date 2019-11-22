@@ -1,6 +1,6 @@
 Code is put into the `pre` div instead of `p` (normal text).
 The former does not have word wrap enabled and this might cause text to overflow the slide.
-I am  (@pat-s) are not aware of any working R-based solutions (e.g. _knitr_ options) right now.
+I (@pat-s) am not aware of any working R-based solutions (e.g. _knitr_ options) right now.
 
 To prevent that, turn on word wrap in the `pre` div by using the following CSS redefinition:
 
