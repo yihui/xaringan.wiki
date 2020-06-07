@@ -23,3 +23,18 @@ pre {
 
 
 </details>
+
+## Indent
+
+The following CSS changes two things:
+
+```css
+.remark-code-line {
+	white-space: pre-wrap;
+	padding-left: 1.85em;
+	text-indent: -1.85em;
+}
+```
+
+- Only elements with `remark-code-line` class, and not all `<pre>` elements, are wrapped
+- Adds indent that corresponds to approximately three characters in the default font. (Reference: https://stackoverflow.com/a/480596/946850)
