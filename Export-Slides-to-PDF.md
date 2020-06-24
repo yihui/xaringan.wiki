@@ -66,3 +66,9 @@ You just need to make one command-line call (or use `system()` to stay in R) whi
 ```r
 system("`npm bin`/decktape remark slides.html slides.pdf") # decktape v2.5.0
 ```
+
+As of more recent (xaringan vx.x.x ?) versions, xaringan provides a wrapper to this conversion, and one can simply call:
+
+```r
+xaringan::decktape()
+```
