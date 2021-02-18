@@ -13,6 +13,39 @@ pagedown::chrome_print("path/to/your/slides.Rmd")
 pagedown::chrome_print("path/to/your/slides.html")
 ```
 
+# With the [xaringanBuilder](https://github.com/jhelvy/xaringanBuilder) package and Chrome
+
+## Install the package
+
+```r 
+# install.packages("remotes")
+remotes::install_github("jhelvy/xaringanBuilder")
+
+library(xaringanBuilder)
+```
+
+## Build a pdf file from a Rmd or html file:
+
+```r 
+build_pdf("slides.Rmd")
+build_pdf("slides.html")
+```
+
+## Include "Complex" or partial slides:
+
+“Complex” slides are slides that contain
+[panelsets](https://pkg.garrickadenbuie.com/xaringanExtra/#/panelset) or
+other html widgets / advanced features that might not render well as a
+pdf. To render these, set `complex_slides = TRUE`. If you want to build a 
+new slide for each increment on [incremental
+slides](https://slides.yihui.org/xaringan/incremental.html#1), set
+`partial_slides = TRUE`.
+
+```r
+build_pdf("slides.Rmd", complex_slides = TRUE, partial_slides = TRUE)
+build_pdf("slides.html", complex_slides = TRUE, partial_slides = TRUE)
+```
+
 # With the webshot package
 
 > Note: this has only been tested on Windows (10), MacOS & Linux right now.
