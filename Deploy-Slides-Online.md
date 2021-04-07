@@ -9,6 +9,8 @@ Cool kids will dump their xaringan slides online and never bring a usb stick to 
 
 [Here is a github page example by TC](https://github.com/tcgriffith/xaringan_gh)
 
+Here is a blog post by Silvia Canelón: [Deploying xaringan Slides: A Ten-Step GitHub Pages Workflow](https://silvia.rbind.io/2021-03-16-deploying-xaringan-slides/)
+
 If you have problems during deploying your xaringan slides online, here are some tips that might be of help.
 
 ## Tips
