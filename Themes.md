@@ -12,7 +12,7 @@ output:
 
 If you want to contribute a theme to xaringan, please read [this blog post](https://yihui.name/en/2017/10/xaringan-themes/).
 
-## Avaliable Themes
+## Available Themes
 
 `xaringan` comes with the default theme as well as user contributed themes. You can see all of the currently 
 available themes using `names(xaringan:::list_css())`:
