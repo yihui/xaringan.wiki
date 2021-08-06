@@ -13,6 +13,7 @@
     * [[Slide Margin]]
     * [[Slide Layouts]]
     * [[Slide Number]]
+    * [[Slide Transitions]]
     * [[Footer and header lines]]
     * [[Progressbar]]
     * [[Word wrapping of code output]]
